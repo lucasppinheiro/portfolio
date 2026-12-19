@@ -13,7 +13,8 @@ Apresentar projetos full stack, APIs e automações, com contexto técnico sufic
 ## Destaques
 
 - Interface responsiva e navegação por seções.
-- Projetos apresentados com contexto, stack e links para demonstração ou código.
+- Projetos apresentados com print, destaques técnicos, stack e links para demonstração e código.
+- Imagem de prévia para compartilhamento no LinkedIn e em outras redes.
 - Export estático otimizado para publicação no GitHub Pages.
 
 ## Stack
@@ -51,14 +52,15 @@ O deploy é executado pelo GitHub Actions a cada push na branch `main` e publica
 src/
   app/          rotas, layout e estilos globais
   components/   componentes reutilizáveis da interface
+  assets/       prints dos projetos
   data/         conteúdo tipado dos projetos
 ```
 
 ## Projetos em destaque
 
-- [AcessaMapa](https://acessamapa.onrender.com) — plataforma colaborativa de acessibilidade urbana. [Código](https://github.com/lucasppinheiro/mapa-acessibilidade)
-- [Futebol Dashboard](https://futebol-dashboard.vercel.app/) — dashboard do Brasileirão com atualização automatizada. [Código](https://github.com/lucasppinheiro/futebol-dashboard)
-- [Auditor de Documentos](https://auditor-documentos-ia.vercel.app) — revisão documental com regras explicáveis e proveniência por campo. [Código](https://github.com/lucasppinheiro/auditor-documentos-ia)
-- [Caderno de Receitas](https://lucasppinheiro.github.io/caderno-de-receitas/) — PWA acessível com busca, filtros e suporte offline. [Código](https://github.com/lucasppinheiro/caderno-de-receitas)
-- [CineSearch](https://github.com/lucasppinheiro/cinesearch) — aplicação de filmes e séries com API .NET 8 e interface React.
-- [Sales API](https://github.com/lucasppinheiro/sales-api) — API REST em Java e Spring Boot para registros e indicadores de vendas.
+- [AcessaMapa](https://acessamapa.onrender.com): plataforma colaborativa de acessibilidade urbana com React, Express e MongoDB. [Código](https://github.com/lucasppinheiro/mapa-acessibilidade)
+- [Sales API](https://sales-api-production-70b4e5a1.up.railway.app/swagger-ui/index.html): API REST em Java e Spring Boot para vendas, produtos e relatórios. [Código](https://github.com/lucasppinheiro/sales-api)
+- [CineSearch](https://cinesearch-jet.vercel.app): busca de filmes e séries com React e API em .NET. [Código](https://github.com/lucasppinheiro/cinesearch)
+- [Auditor de Documentos](https://auditor-documentos-ia.vercel.app): revisão documental com regras explicáveis e proveniência por campo. [Código](https://github.com/lucasppinheiro/auditor-documentos-ia)
+
+Outros projetos: [Futebol Dashboard](https://futebol-dashboard.vercel.app/) ([código](https://github.com/lucasppinheiro/futebol-dashboard)) e [Caderno de Receitas](https://lucasppinheiro.github.io/caderno-de-receitas/) ([código](https://github.com/lucasppinheiro/caderno-de-receitas)).
