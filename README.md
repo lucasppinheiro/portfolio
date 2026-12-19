@@ -60,7 +60,7 @@ src/
 
 - [AcessaMapa](https://acessamapa.onrender.com): plataforma colaborativa de acessibilidade urbana com React, Express e MongoDB. [Código](https://github.com/lucasppinheiro/mapa-acessibilidade)
 - [Sales API](https://sales-api-production-70b4e5a1.up.railway.app/swagger-ui/index.html): API REST em Java e Spring Boot para vendas, produtos e relatórios. [Código](https://github.com/lucasppinheiro/sales-api)
-- [CineSearch](https://cinesearch-jet.vercel.app): busca de filmes e séries com React e API em .NET. [Código](https://github.com/lucasppinheiro/cinesearch)
 - [Auditor de Documentos](https://auditor-documentos-ia.vercel.app): revisão documental com regras explicáveis e proveniência por campo. [Código](https://github.com/lucasppinheiro/auditor-documentos-ia)
+- [Futebol Dashboard](https://futebol-dashboard.vercel.app/): dashboard do Brasileirão com dados oficiais atualizados de hora em hora. [Código](https://github.com/lucasppinheiro/futebol-dashboard)
 
-Outros projetos: [Futebol Dashboard](https://futebol-dashboard.vercel.app/) ([código](https://github.com/lucasppinheiro/futebol-dashboard)) e [Caderno de Receitas](https://lucasppinheiro.github.io/caderno-de-receitas/) ([código](https://github.com/lucasppinheiro/caderno-de-receitas)).
+Outros projetos: [CineSearch](https://cinesearch-jet.vercel.app) ([código](https://github.com/lucasppinheiro/cinesearch)) e [Caderno de Receitas](https://lucasppinheiro.github.io/caderno-de-receitas/) ([código](https://github.com/lucasppinheiro/caderno-de-receitas)).
