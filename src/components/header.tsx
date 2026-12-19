@@ -3,7 +3,7 @@
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
-const links = [{ href: "#projetos", label: "Projetos" }, { href: "#tecnologias", label: "Tecnologias" }, { href: "#contato", label: "Contato" }];
+const links = [{ href: "#projetos", label: "Projetos" }, { href: "#experiencia", label: "Experiência" }, { href: "#tecnologias", label: "Tecnologias" }, { href: "#contato", label: "Contato" }];
 
 export function Header() {
   const [open, setOpen] = useState(false);

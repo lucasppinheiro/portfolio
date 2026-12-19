@@ -5,9 +5,45 @@ import { featuredProjects, otherProjects, type Project } from "@/data/projects";
 
 const skills = [
   { area: "Front-end", items: "React, TypeScript e Next.js" },
-  { area: "Back-end", items: "Node.js, Java com Spring Boot, .NET e Python" },
+  { area: "Back-end", items: "Node.js, Java com Spring Boot, C# com .NET e Python com Flask" },
   { area: "Bancos de dados", items: "PostgreSQL e MongoDB" },
-  { area: "Testes e entrega", items: "Vitest, JUnit, Playwright, Docker e GitHub Actions" },
+  { area: "Testes e entrega", items: "Vitest, JUnit, Playwright, Testcontainers, Docker e GitHub Actions" },
+];
+
+const experiences = [
+  {
+    role: "Estágio em desenvolvimento de automação",
+    company: "Paipe",
+    period: "set/2026 a dez/2026, remoto",
+    tasks: [
+      "Desenvolvi scripts em Python que acessam documentos técnicos em um sistema web e fazem o preenchimento e a conferência das informações.",
+      "Usei modelos de IA multimodal para analisar e extrair dados de documentos em PDF e imagem.",
+      "O trabalho reduziu bastante o tempo gasto por documento e o trabalho manual.",
+    ],
+    tools: "Python e IA multimodal",
+  },
+  {
+    role: "Estágio em desenvolvimento full stack",
+    company: "NL Consulting Brasil",
+    period: "mai/2026 a jul/2026, remoto",
+    tasks: [
+      "Desenvolvi dashboards e ferramentas internas de apoio à gestão de riscos.",
+      "Apoiei projetos de governança, riscos, compliance e cibersegurança, organizando evidências e matrizes de riscos e controles.",
+      "Identifiquei processos que podiam ser automatizados.",
+    ],
+    tools: "React, Node.js, Python e APIs REST",
+  },
+  {
+    role: "Aprendiz de suporte N1",
+    company: "ForLogic Software",
+    period: "set/2025 a mar/2026, presencial",
+    tasks: [
+      "Registrei, fiz a triagem e investiguei ocorrências no HubSpot, como ponte entre os clientes e a empresa.",
+      "Repassei o feedback dos clientes para outras equipes, com o contexto necessário para priorizar.",
+      "Acompanhei indicadores de atendimento (CSAT, SLA, backlog, reabertura e escalonamento) e montei relatórios.",
+    ],
+    tools: "HubSpot, Excel e Power BI",
+  },
 ];
 
 const container = "mx-auto w-full max-w-5xl px-6";
@@ -50,11 +86,13 @@ export default function Home() {
             Disponível para estágio e vaga júnior
           </p>
           <h1 className="mt-4 text-[clamp(2.25rem,5vw,3.5rem)] font-extrabold leading-[1.05] tracking-[-0.03em] text-ink">Oi, eu sou o Lucas.</h1>
-          <p className="mt-5 max-w-[56ch] leading-7 text-muted sm:text-lg sm:leading-8">Sou desenvolvedor full stack com React, Node.js e Java, de Cornélio Procópio (PR). Estudo Análise e Desenvolvimento de Sistemas na Universidade Tecnológica Federal do Paraná, com formatura prevista para o segundo semestre de 2027.</p>
+          <p className="mt-5 max-w-[56ch] leading-7 text-muted sm:text-lg sm:leading-8">Sou desenvolvedor full stack em Cornélio Procópio (PR) e estudo Análise e Desenvolvimento de Sistemas na Universidade Tecnológica Federal do Paraná, com formatura prevista para o segundo semestre de 2027.</p>
+          <p className="mt-3 max-w-[56ch] text-sm leading-6 text-muted sm:text-base"><span className="font-semibold text-ink">Trabalho com:</span> Python, Java, C#, TypeScript, React, Next.js, Node.js, Spring Boot e .NET.</p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a className="inline-flex min-h-11 items-center rounded-lg bg-brand px-5 text-sm font-bold text-white transition-colors hover:bg-brand-deep" href="#projetos">Ver projetos</a>
             <a className="inline-flex min-h-11 items-center rounded-lg px-5 text-sm font-bold text-ink ring-1 ring-line transition-colors hover:ring-brand" href="https://github.com/lucasppinheiro" target="_blank" rel="noreferrer">GitHub<NewTab /></a>
             <a className="inline-flex min-h-11 items-center rounded-lg px-5 text-sm font-bold text-ink ring-1 ring-line transition-colors hover:ring-brand" href="https://www.linkedin.com/in/lucaspinheirodev" target="_blank" rel="noreferrer">LinkedIn<NewTab /></a>
+            <a className="inline-flex min-h-11 items-center rounded-lg px-5 text-sm font-bold text-ink ring-1 ring-line transition-colors hover:ring-brand" href="Lucas-Gabriel-Pinheiro-Curriculo.pdf" target="_blank" rel="noreferrer">Currículo (PDF)<NewTab /></a>
           </div>
         </div>
       </section>
@@ -72,6 +110,24 @@ export default function Home() {
             </li>)}
           </ul>
           <p className="mt-8 text-sm text-muted">As demos do AcessaMapa e do CineSearch ficam num servidor gratuito que dorme quando ninguém usa, então podem demorar até 1 minuto para abrir.</p>
+        </div>
+      </section>
+
+      <section id="experiencia" className="border-t border-line py-16 sm:py-20">
+        <div className={container}>
+          <h2 className="text-2xl font-extrabold tracking-[-0.02em] text-ink">Experiência</h2>
+          <ol className="mt-8 max-w-3xl">
+            {experiences.map((item) => <li className="relative border-l-2 border-line pb-10 pl-7 last:border-transparent last:pb-0" key={item.company}>
+              <span className="absolute -left-[9px] top-1 size-4 rounded-full border-[3px] border-white bg-brand ring-2 ring-brand/25" aria-hidden="true" />
+              <p className="text-sm font-semibold text-muted">{item.period}</p>
+              <h3 className="mt-1 text-lg font-bold leading-snug text-ink">{item.role}</h3>
+              <p className="font-semibold text-brand">{item.company}</p>
+              <ul className="mt-3 list-disc space-y-1.5 pl-5 text-[15px] leading-6 text-muted marker:text-brand">
+                {item.tasks.map((task) => <li key={task}>{task}</li>)}
+              </ul>
+              <p className="mt-3 text-sm text-muted"><span className="font-semibold text-ink">Ferramentas:</span> {item.tools}</p>
+            </li>)}
+          </ol>
         </div>
       </section>
 
