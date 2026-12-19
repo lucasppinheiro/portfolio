@@ -7,10 +7,12 @@ import futebol from "@/assets/projects/futebol.webp";
 import salesApi from "@/assets/projects/sales-api.webp";
 
 export type Project = {
+  slug: string;
   name: string;
   category: string;
   description: string;
   highlights: string[];
+  proof?: string;
   stack: string[];
   repository: string;
   demo?: string;
@@ -21,9 +23,11 @@ export type Project = {
 
 export const featuredProjects: Project[] = [
   {
+    slug: "acessamapa",
+    proof: "Testes de ponta a ponta com Playwright, checagem de acessibilidade com axe e cobertura mínima de 80%.",
     name: "AcessaMapa",
-    category: "Full stack · Node.js",
-    description: "Plataforma colaborativa para consultar e contribuir com informações de acessibilidade urbana, com lista, mapa, avaliações e moderação.",
+    category: "Full stack com Node.js",
+    description: "Mapa colaborativo em que qualquer pessoa consulta e avalia a acessibilidade de lugares da cidade, como rampas e banheiros adaptados.",
     highlights: [
       "Login com JWT e permissões por perfil; novas contribuições passam por moderação.",
       "Testes unitários, de integração e E2E com Playwright e axe, com cobertura mínima de 80%.",
@@ -37,9 +41,11 @@ export const featuredProjects: Project[] = [
     imageAlt: "Tela do AcessaMapa com a busca e a lista de locais e seus recursos de acessibilidade",
   },
   {
+    slug: "sales-api",
+    proof: "131 testes automatizados, parte deles rodando em um PostgreSQL real com Testcontainers.",
     name: "Sales API",
-    category: "Back-end · Java",
-    description: "API REST para registrar vendas com itens e produtos, com total calculado pela API, histórico de correções e relatórios por vendedor e por produto.",
+    category: "Back-end com Java",
+    description: "API para registrar vendas e descobrir quem vendeu mais e quais produtos mais saíram em um período.",
     highlights: [
       "131 testes automatizados, incluindo testes em PostgreSQL real com Testcontainers.",
       "Banco versionado com Flyway e documentação interativa no Swagger.",
@@ -53,9 +59,11 @@ export const featuredProjects: Project[] = [
     imageAlt: "Documentação Swagger da Sales API com as rotas de produtos e vendedores",
   },
   {
+    slug: "auditor-de-documentos",
+    proof: "Cada alerta segue uma de 13 regras explicáveis; a IA só completa campos que faltam.",
     name: "Auditor de Documentos",
-    category: "Full stack · IA aplicada",
-    description: "Apoio à revisão documental que organiza indícios para análise humana, com regras explicáveis, origem de cada campo e trilha de auditoria.",
+    category: "Full stack com IA aplicada",
+    description: "Lê documentos e aponta inconsistências para uma pessoa revisar, mostrando de onde veio cada informação.",
     highlights: [
       "Parser determinístico como fonte principal; a IA só preenche campos ausentes, com validação Zod.",
       "13 regras explicáveis, cada achado com severidade, confiança e evidência.",
@@ -68,9 +76,11 @@ export const featuredProjects: Project[] = [
     imageAlt: "Painel do Auditor de Documentos com a revisão atual e os números da avaliação",
   },
   {
+    slug: "futebol-dashboard",
+    proof: "Antes de publicar, os dados passam por testes e são conferidos com o ge.",
     name: "Futebol Dashboard",
-    category: "Dados e automação · Python",
-    description: "Dashboard do Brasileirão com classificação, rodadas, artilharia, gráficos, comparador e uma página para cada clube.",
+    category: "Dados e automação com Python",
+    description: "Tabela, rodadas e artilharia do Brasileirão, atualizadas sozinhas a cada hora com os dados da CBF.",
     highlights: [
       "Dados oficiais da CBF, conferidos com o ge para saber se a classificação está atualizada.",
       "O GitHub Actions atualiza os dados de hora em hora, roda os testes e só publica quando a validação passa.",
@@ -86,9 +96,10 @@ export const featuredProjects: Project[] = [
 
 export const otherProjects: Project[] = [
   {
+    slug: "cinesearch",
     name: "CineSearch",
-    category: "Full stack · .NET",
-    description: "Busca de filmes e séries com filtros, trailers e recomendações, usando uma API própria em .NET entre o front-end React e o TMDB.",
+    category: "Full stack com .NET",
+    description: "Busca de filmes e séries com filtros, trailer e recomendações, usando a base do TMDB.",
     highlights: ["CI com testes, lint, build e Docker Compose."],
     stack: ["React", "TypeScript", ".NET 10", "Docker"],
     repository: "https://github.com/lucasppinheiro/cinesearch",
@@ -98,9 +109,10 @@ export const otherProjects: Project[] = [
     imageAlt: "Página inicial do CineSearch com busca, filtros e filmes em alta",
   },
   {
+    slug: "caderno-de-receitas",
     name: "Caderno de Receitas",
-    category: "Front-end · PWA",
-    description: "Catálogo de receitas brasileiras com busca, filtros e funcionamento offline.",
+    category: "Front-end e PWA",
+    description: "Receitas brasileiras com busca e filtros, que funciona até sem internet.",
     highlights: ["Testes de navegação por teclado e acessibilidade com Playwright e axe, no computador e no celular."],
     stack: ["React", "TypeScript", "PWA", "Vitest"],
     repository: "https://github.com/lucasppinheiro/caderno-de-receitas",
