@@ -5,7 +5,7 @@ import "./globals.css";
 const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree" });
 
 const title = "Lucas Pinheiro | Desenvolvedor Full Stack";
-const description = "Lucas Pinheiro, desenvolvedor full stack e estudante de Análise e Desenvolvimento de Sistemas na Universidade Tecnológica Federal do Paraná (UTFPR). Projetos em Python, Java, C# e TypeScript, todos no ar e com código aberto.";
+const description = "Lucas Pinheiro, desenvolvedor full stack e estudante de Análise e Desenvolvimento de Sistemas na Universidade Tecnológica Federal do Paraná (UTFPR). Projetos em Python, Java, C# e TypeScript, com demonstração online e código aberto.";
 
 const siteUrl = "https://lucasppinheiro.github.io/portfolio/";
 const previewImage = { url: `${siteUrl}og-image.png`, width: 1200, height: 630, alt: "Lucas Pinheiro, desenvolvedor Full Stack" };

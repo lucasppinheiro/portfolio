@@ -7,7 +7,7 @@ const links = [{ href: "#projetos", label: "Projetos" }, { href: "#experiencia",
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  return <header className="sticky top-0 z-20 bg-white/90 backdrop-blur-md">
+  return <header className="sticky top-0 z-20 border-b border-line bg-page">
     <nav className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between px-6" aria-label="Navegação principal">
       <a href="#inicio" className="font-bold text-ink">Lucas Pinheiro</a>
       <div className="hidden items-center gap-1 md:flex">{links.map((link) => <a className="rounded-md px-3 py-2 text-sm font-semibold text-muted transition-colors hover:bg-line/60 hover:text-ink" href={link.href} key={link.href}>{link.label}</a>)}</div>
