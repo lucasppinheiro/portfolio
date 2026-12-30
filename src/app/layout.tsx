@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
+  alternates: { canonical: siteUrl },
   openGraph: { title, description, type: "website", locale: "pt_BR", siteName: "Lucas Pinheiro", url: siteUrl, images: [previewImage] },
   twitter: { card: "summary_large_image", title, description, images: [previewImage.url] },
 };

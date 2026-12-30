@@ -80,17 +80,17 @@ export const featuredProjects: Project[] = [
     proof: "Antes de publicar, os dados passam por testes e são conferidos com o ge.",
     name: "Futebol Dashboard",
     category: "Dados e automação com Python",
-    description: "Tabela, rodadas e artilharia do Brasileirão, atualizadas sozinhas a cada hora com os dados da CBF.",
+    description: "Jogos, tabela e artilharia do Brasileirão, com os dados da CBF atualizados sozinhos durante o campeonato.",
     highlights: [
       "Dados oficiais da CBF, conferidos com o ge para saber se a classificação está atualizada.",
-      "O GitHub Actions atualiza os dados de hora em hora, roda os testes e só publica quando a validação passa.",
+      "O GitHub Actions atualiza os dados nos horários de jogo, roda os testes e só publica quando a validação passa.",
       "Build estático com páginas por clube e endpoints JSON, publicado na Vercel.",
     ],
     stack: ["Python", "Flask", "Chart.js", "GitHub Actions"],
     repository: "https://github.com/lucasppinheiro/futebol-dashboard",
     demo: "https://futebol-dashboard.vercel.app/",
     image: futebol,
-    imageAlt: "Tabela de classificação do Brasileirão no Futebol Dashboard",
+    imageAlt: "Temporada 2026 no Futebol Dashboard, com o campeão, os gols por rodada e a tabela",
   },
 ];
 

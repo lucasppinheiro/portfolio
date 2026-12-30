@@ -1,6 +1,8 @@
-# Portfólio — Lucas Pinheiro
+# Portfólio de Lucas Pinheiro
 
-Portfólio de Lucas Pinheiro construído com **Next.js**, **TypeScript** e **Tailwind CSS**. O site é exportado estaticamente e reúne aplicações web, APIs, automações e projetos de dados.
+[![Deploy](https://github.com/lucasppinheiro/portfolio/actions/workflows/deploy-pages.yml/badge.svg?branch=main)](https://github.com/lucasppinheiro/portfolio/actions/workflows/deploy-pages.yml)
+
+Site construído com **Next.js**, **TypeScript** e **Tailwind CSS**. É exportado estaticamente e reúne aplicações web, APIs, automações e projetos de dados.
 
 ## Site
 
@@ -37,6 +39,7 @@ Abra [http://localhost:3000](http://localhost:3000).
 ## Build de produção
 
 ```bash
+npm run lint
 npm run build
 ```
 
@@ -61,6 +64,6 @@ src/
 - [AcessaMapa](https://acessamapa.onrender.com): plataforma colaborativa de acessibilidade urbana com React, Express e MongoDB. [Código](https://github.com/lucasppinheiro/mapa-acessibilidade)
 - [Sales API](https://sales-api-production-70b4e5a1.up.railway.app/swagger-ui/index.html): API REST em Java e Spring Boot para vendas, produtos e relatórios. [Código](https://github.com/lucasppinheiro/sales-api)
 - [Auditor de Documentos](https://auditor-documentos-ia.vercel.app): revisão documental com regras explicáveis e proveniência por campo. [Código](https://github.com/lucasppinheiro/auditor-documentos-ia)
-- [Futebol Dashboard](https://futebol-dashboard.vercel.app/): dashboard do Brasileirão com dados oficiais atualizados de hora em hora. [Código](https://github.com/lucasppinheiro/futebol-dashboard)
+- [Futebol Dashboard](https://futebol-dashboard.vercel.app/): dashboard do Brasileirão com dados oficiais atualizados nos horários de jogo. [Código](https://github.com/lucasppinheiro/futebol-dashboard)
 
 Outros projetos: [CineSearch](https://cinesearch-jet.vercel.app) ([código](https://github.com/lucasppinheiro/cinesearch)) e [Caderno de Receitas](https://lucasppinheiro.github.io/caderno-de-receitas/) ([código](https://github.com/lucasppinheiro/caderno-de-receitas)).
